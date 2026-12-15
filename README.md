@@ -2,53 +2,54 @@
 
 **Adaptive Unified Reasoning and Execution**
 
-Research into reliable numerical computation and verifiable AI systems.
+From numerical foundations to verifiable AI systems.
 
 ## Overview
 
-AUREX is an independent research and engineering project developed from first
-principles. Its long-term objective is to connect numerical computation,
-learning systems and tool-assisted reasoning with explicit assumptions,
-reproducible experiments and independently checked results.
+AUREX is an independent research and engineering project exploring reliable numerical computation, learning systems, and tool-assisted reasoning.
 
-Development begins with small numerical programs whose behavior can be
-explained, tested and reproduced.
+Development begins with small, inspectable programs. Each stage will document its assumptions, reference methods, failure cases, and measured results.
 
 ## Current stage
 
-**Repository initialization.** This first revision establishes the project
-description and repository hygiene. Implementation and experiment results
-will be added in subsequent commits.
+**Research foundations — implementation pending.**
 
-The research scope below describes planned work. This revision does not
-provide an AI model, a numerical runtime or completed benchmark results.
+The repository currently contains the project brief and repository configuration. The next milestone is **Mission 001: First Verified Computation**, a two-term integer dot product with independently derived expected results, focused tests, and a controlled error experiment.
+
+## Research direction
+
+The following areas describe the planned research scope.
+
+| Area | Focus |
+|---|---|
+| Numerical foundations | Arithmetic, tensor operations, precision, and error behavior. |
+| Learning systems | Automatic differentiation, model architecture, training, and inference. |
+| Reasoning and execution | Evidence tracking, memory, tool use, and controlled evaluation. |
+
+Each stage requires tested implementations and reproducible results.
 
 ## First research study
 
 **AUREX-R001**
 
-*Evidence-Bearing Adaptive Numerical Computation: Cross-Language Verification
-of Dot Products under Finite-Precision Arithmetic*
+*Evidence-Bearing Adaptive Numerical Computation: Cross-Language Verification of Dot Products under Finite-Precision Arithmetic*
 
-The first study will examine input meaning, exact references and failure
-cases in small dot products. Initial work is a replication and engineering
-study; scientific novelty has not been established.
+The initial study will examine the representation and interpretation of input values, exact reference methods, and failure cases in small dot-product computations. Work begins with integer arithmetic, then extends to floating-point behavior and cross-language comparisons.
 
-The next implementation milestone is a two-term integer computation with
-hand-derived expected results, focused tests and a controlled error experiment.
+**Study type:** Replication and controlled experiments.  
+**Novelty status:** Not yet established.
 
 ## Engineering principles
 
-- Implement the core algorithms within the project; use standard language
-  runtimes and development tools where appropriate.
-- Keep candidate computations separate from their reference checks.
-- Record assumptions, methods, environments and limitations with results.
-- Preserve failed experiments and counterexamples as research evidence.
-- Describe planned capabilities and demonstrated results separately.
+- **Explicit contracts.** Define supported inputs, assumptions, and the scope of every result.
+- **Independent checks.** Keep candidate computations separate from their reference methods.
+- **Reproducible experiments.** Record environments, procedures, and observed outcomes.
+- **Failure analysis.** Preserve failed experiments and counterexamples as research evidence.
+- **Measured progress.** Distinguish planned capabilities from demonstrated results.
 
-The planned core will not rely on pretrained weights, hosted model APIs or
-ready-made AI frameworks. Any external reference tool will be documented
-separately from the core implementation.
+Core algorithms will be developed within AUREX. Standard language runtimes and development tools may be used with documented boundaries.
+
+The planned core will not rely on pretrained weights, hosted model APIs, or ready-made AI frameworks. External reference tools will be documented separately from the core implementation.
 
 ## Maintainer
 
@@ -56,6 +57,4 @@ separately from the core implementation.
 
 ## License
 
-A project license has not yet been selected.
-# AUREX
-# AUREX
+This repository does not currently include a license file.
