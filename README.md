@@ -2,52 +2,58 @@
 
 **Adaptive Unified Reasoning and Execution**
 
-From numerical foundations to verifiable AI systems.
+Engineering foundations for reliable computation and verifiable AI.
 
 ## Overview
 
-AUREX is an independent research and engineering project exploring reliable numerical computation, learning systems, and tool-assisted reasoning.
+AUREX is an independent research and engineering program focused on reliable numerical computation, learning systems, and tool-assisted reasoning.
 
-Development begins with small, inspectable programs. Each stage will document its assumptions, reference methods, failure cases, and measured results.
+Its long-term objective is to develop systems whose assumptions, behavior, and limitations can be examined through reproducible experiments. Work begins with small, inspectable programs. Each new capability must be supported by documented reference checks and reproducible results.
 
-## Current stage
+## Repository status
 
-**Research foundations — implementation pending.**
+**Stage: Research foundations**
 
-The repository currently contains the project brief and repository configuration. The next milestone is **Mission 001: First Verified Computation**, a two-term integer dot product with independently derived expected results, focused tests, and a controlled error experiment.
+The published repository currently contains this project brief and Git ignore rules. Implementation and experiment results are pending.
 
-## Research direction
+The next engineering milestone is **Mission 001: First Verified Computation**. It will introduce a two-term integer dot product with independently derived expected results, focused tests, and a controlled error experiment.
 
-The following areas describe the planned research scope.
+## Research scope
 
-| Area | Focus |
-|---|---|
-| Numerical foundations | Arithmetic, tensor operations, precision, and error behavior. |
-| Learning systems | Automatic differentiation, model architecture, training, and inference. |
-| Reasoning and execution | Evidence tracking, memory, tool use, and controlled evaluation. |
+The following areas describe planned work and the evidence needed to evaluate it.
 
-Each stage requires tested implementations and reproducible results.
+| Research area | Planned scope | Evaluation basis |
+|---|---|---|
+| Numerical foundations | Arithmetic, tensor operations, precision, and error behavior | Independent reference calculations and documented numerical error |
+| Learning systems | Automatic differentiation, model architecture, training, and inference | Analytical checks, baseline comparisons, and recorded evaluation conditions |
+| Reasoning and execution | Evidence tracking, memory, tool use, and controlled evaluation | Traceable sources, explicit tool permissions, and reproducible task evaluations |
 
-## First research study
+## Initial research program
 
 **AUREX-R001**
 
 *Evidence-Bearing Adaptive Numerical Computation: Cross-Language Verification of Dot Products under Finite-Precision Arithmetic*
 
-The initial study will examine the representation and interpretation of input values, exact reference methods, and failure cases in small dot-product computations. Work begins with integer arithmetic, then extends to floating-point behavior and cross-language comparisons.
+The study asks when a small dot-product result can be accepted under a stated interpretation of its inputs and an explicit error tolerance.
 
-**Study type:** Replication and controlled experiments.  
-**Novelty status:** Not yet established.
+Initial work will examine integer arithmetic and independently justified reference results. Later experiments will address floating-point behavior, operation order, and cross-language comparisons.
 
-## Engineering principles
+The intended output is a reproducible study documenting assumptions, reference calculations, observed error, and failure cases.
 
-- **Explicit contracts.** Define supported inputs, assumptions, and the scope of every result.
-- **Independent checks.** Keep candidate computations separate from their reference methods.
-- **Reproducible experiments.** Record environments, procedures, and observed outcomes.
-- **Failure analysis.** Preserve failed experiments and counterexamples as research evidence.
-- **Measured progress.** Distinguish planned capabilities from demonstrated results.
+- **Study type:** Replication and controlled experiments.
+- **Novelty status:** Not yet established.
 
-Core algorithms will be developed within AUREX. Standard language runtimes and development tools may be used with documented boundaries.
+## Engineering standards
+
+- **Specify behavior.** Define supported inputs, outputs, numerical precision, and operating limits.
+- **Verify independently.** Compare implementations with justified reference methods and retain known failure cases.
+- **Record experiments.** Document input provenance, environment versions, procedures, and observed outcomes.
+- **Measure performance.** Report numerical error, runtime, and memory use under documented conditions.
+- **Control change.** Keep changes focused and document what was tested, what changed, and what remains unresolved.
+
+## Implementation policy
+
+Core algorithms will be developed within AUREX. Standard language runtimes, platform interfaces, and development tools may be used with documented boundaries.
 
 The planned core will not rely on pretrained weights, hosted model APIs, or ready-made AI frameworks. External reference tools will be documented separately from the core implementation.
 
