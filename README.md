@@ -6,6 +6,7 @@ Engineering foundations for reliable computation and verifiable AI
 
 ## Overview
 
+
 AUREX is an independent research and engineering program focused on reliable numerical computation, learning systems, and tool-assisted reasoning.
 
 The long-term objective is to develop systems whose assumptions, behavior, and limitations can be examined through reproducible experiments. Work begins with small, inspectable programs. Each new capability must be supported by documented reference checks and reproducible results.
