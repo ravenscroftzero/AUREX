@@ -1,3 +1,25 @@
+
+# macOS
 .DS_Store
+
+# Python
 __pycache__/
 *.py[cod]
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.o
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Private keys
+*.pem
+*.key
+
+# Logs
+*.log
