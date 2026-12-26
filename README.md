@@ -18,7 +18,8 @@ The repository currently contains this project brief and a `.gitignore` file. Im
 
 ### First engineering milestone
 
-**Mission 001**<br>
+**Mission 001**
+
 *First Verified Computation*
 
 Implement a two-term integer dot product and verify it through independent reference calculations, focused tests and a controlled error experiment.
@@ -27,8 +28,8 @@ Implement a two-term integer dot product and verify it through independent refer
 
 - Documented integer input requirements and expected behavior
 - Independently calculated reference cases covering zero, negative values and cancellation
-- Test records showing agreement with the reference values and detection of a deliberately introduced arithmetic error
-- A record of the commands, language versions, tool versions and observed results needed to repeat the experiment
+- Test records showing exact agreement with reference values and detection of a deliberately introduced arithmetic error
+- Commands, language versions, tool versions and observed results needed to repeat the experiment
 
 ## Research scope
 
@@ -46,19 +47,19 @@ Implement a two-term integer dot product and verify it through independent refer
 
 The study examines how input representation and evaluation order affect dot products. It considers what evidence is needed to assess each result under a declared arithmetic model.
 
-For supported integer inputs, results must agree exactly with independently calculated reference values. Later floating-point experiments will use documented reference methods and justified error tolerances to examine rounding, evaluation order and differences across languages.
+Integer results must match independently calculated reference values exactly for all supported inputs. Later floating-point experiments will use documented reference methods and justified error tolerances to examine rounding, evaluation order and differences across languages.
 
-The study will document assumptions, reference calculations, observed errors and failure cases.
-
-The study is designed for replication and controlled experiments. Its novelty has yet to be established.
+The study will document assumptions, reference calculations, observed errors and failure cases so others can repeat the controlled experiments. Its novelty has yet to be established.
 
 ## Engineering standards
 
-- **Define** supported inputs, expected outputs, numerical precision and operating limits.
-- **Verify independently** using a justified reference method. Retain known failure cases and state which inputs and conditions the evidence covers.
-- **Record** input provenance, environment versions, procedures and observed outcomes.
-- **Report** numerical error, runtime and memory use under documented conditions.
-- **Keep changes focused** and document what changed, what was tested and what remains unresolved.
+| Area | Required documentation |
+| --- | --- |
+| Specification | Supported inputs, expected outputs, numerical precision and operating limits |
+| Independent verification | Justification for the reference method, inputs tested, test conditions and known failure cases |
+| Reproducibility | Input sources, environment versions, procedures and observed outcomes |
+| Performance | Numerical error, runtime and memory use under documented conditions |
+| Change control | Scope of each focused change, tests performed and unresolved issues |
 
 ## Implementation policy
 
