@@ -8,13 +8,13 @@ Engineering foundations for reliable computation and verifiable AI
 
 AUREX is an independent research and engineering program focused on reliable numerical computation, learning systems and tool-assisted reasoning.
 
-The goal is to build systems whose assumptions, behavior and limitations can be examined through reproducible experiments. Work begins with small programs that are easy to inspect. Each new capability requires documented reference checks and reproducible results.
+Work begins with small programs that others can inspect and rerun. Each new capability requires documented reference checks and reproducible results. The aim is to make the assumptions and limitations behind each result clear.
 
 ## Repository status
 
 **Research foundations**
 
-The repository currently contains this project brief and a `.gitignore` file. Implementation, tests and experimental results have yet to be published.
+The repository currently contains only this project brief and a `.gitignore` file. The implementation, tests and experimental results have yet to be published.
 
 ### First engineering milestone
 
@@ -22,14 +22,14 @@ The repository currently contains this project brief and a `.gitignore` file. Im
 
 *First Verified Computation*
 
-Implement a two-term integer dot product and verify it through independent reference calculations, focused tests and a controlled error experiment.
+Implement a two-term integer dot product and verify it against independent calculations.
 
 #### Planned acceptance criteria
 
-- Documented integer input requirements and expected behavior
-- Independently calculated reference cases covering zero, negative values and cancellation
-- Test records showing exact agreement with reference values and detection of a deliberately introduced arithmetic error
-- Commands, language versions, tool versions and observed results needed to repeat the experiment
+- Define the supported integer inputs and expected behavior
+- Calculate independent reference values for cases involving zero, negative numbers and cancellation
+- Record test runs showing exact agreement with reference values and detection of a deliberately introduced arithmetic error
+- Document the commands and observed results along with the versions of each language and tool used
 
 ## Research scope
 
@@ -43,13 +43,15 @@ Implement a two-term integer dot product and verify it through independent refer
 
 **AUREX-R001**
 
-*Evidence-Bearing Adaptive Numerical Computation: Cross-Language Verification of Dot Products under Finite-Precision Arithmetic*
+**Evidence-Bearing Adaptive Numerical Computation**
+
+*Cross-Language Verification of Dot Products under Finite-Precision Arithmetic*
 
 The study examines how input representation and evaluation order affect dot products. It considers what evidence is needed to assess each result under a declared arithmetic model.
 
-Integer results must match independently calculated reference values exactly for all supported inputs. Later floating-point experiments will use documented reference methods and justified error tolerances to examine rounding, evaluation order and differences across languages.
+Integer results must match independently calculated reference values exactly for all supported inputs. Later floating-point experiments will compare rounding effects across languages and evaluation orders using documented reference methods and justified error tolerances.
 
-The study will document assumptions, reference calculations, observed errors and failure cases so others can repeat the controlled experiments. Its novelty has yet to be established.
+The study will document its assumptions and reference calculations alongside observed errors and failure cases so others can repeat the controlled experiments. Its novelty has yet to be established.
 
 ## Engineering standards
 
