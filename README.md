@@ -33,11 +33,11 @@ Implement a two-term integer dot product and verify it against independent calcu
 
 ## Research scope
 
-| Research area | Planned scope | Evaluation basis |
+| Research area | Planned work | Evaluation method |
 | --- | --- | --- |
-| Numerical foundations | Arithmetic, tensor operations, precision and error behavior | Independent reference calculations and documented numerical error |
-| Learning systems | Automatic differentiation, model architecture, training and inference | Analytical checks, baseline comparisons and recorded evaluation conditions |
-| Reasoning and execution | Evidence tracking, memory, tool use and controlled evaluation | Traceable sources, explicit tool permissions and reproducible task evaluations |
+| Numerical foundations | Arithmetic and tensor operations at different levels of precision | Compare results with independent calculations and report the numerical error |
+| Learning systems | Automatic differentiation and model architecture for training and inference | Run analytical checks and baseline comparisons under documented conditions |
+| Reasoning and execution | Evidence tracking, memory and tool use | Repeat controlled task evaluations with traceable sources and explicit tool permissions |
 
 ## Initial research program
 
