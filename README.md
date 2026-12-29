@@ -55,13 +55,13 @@ The study will document its assumptions and reference calculations alongside obs
 
 ## Engineering standards
 
-| Area | Required documentation |
-| --- | --- |
-| Specification | Supported inputs, expected outputs, numerical precision and operating limits |
-| Independent verification | Justification for the reference method, inputs tested, test conditions and known failure cases |
-| Reproducibility | Input sources, environment versions, procedures and observed outcomes |
-| Performance | Numerical error, runtime and memory use under documented conditions |
-| Change control | Scope of each focused change, tests performed and unresolved issues |
+| Area | What to define | What to record |
+| --- | --- | --- |
+| Specification | Supported inputs and operating limits | Expected outputs and required numerical precision |
+| Independent verification | Reference method and rationale | Inputs and conditions tested, including known failure cases |
+| Reproducibility | Input sources and environment versions | Procedure and observed results |
+| Performance | Measurement conditions | Numerical error, runtime and memory use |
+| Change control | Scope of each focused change | Tests performed and unresolved issues |
 
 ## Implementation policy
 
