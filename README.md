@@ -65,9 +65,10 @@ The study will document its assumptions and reference calculations alongside obs
 
 ## Implementation policy
 
-Core algorithms will be developed within AUREX. Standard language runtimes, platform interfaces and development tools may be used with documented boundaries.
-
-The planned core will not rely on pretrained weights, hosted model APIs or ready-made AI frameworks. External reference tools will be documented separately from the core implementation.
+- Develop the core algorithms within AUREX
+- Keep the core independent of pretrained weights, hosted model APIs and ready-made AI frameworks
+- Document the permitted uses of standard language runtimes, platform interfaces and development tools
+- Describe external reference tools separately from the core implementation
 
 ## Maintainer
 
