@@ -8,7 +8,7 @@ Engineering foundations for reliable computation and verifiable AI
 
 AUREX is an independent research and engineering program focused on reliable numerical computation, learning systems and tool-assisted reasoning.
 
-Work begins with small programs that others can inspect and rerun. Each new capability requires documented reference checks and reproducible results. The aim is to make the assumptions and limitations behind each result clear.
+The first implementation will establish a reference for later research by recording the supported input domain, independent calculations and test results.
 
 ## Repository status
 
@@ -47,11 +47,11 @@ Implement a two-term integer dot product and verify it against independent calcu
 
 *Cross-Language Verification of Dot Products under Finite-Precision Arithmetic*
 
-The study examines how input representation and evaluation order affect dot products. It considers what evidence is needed to assess each result under a declared arithmetic model.
+The study examines how input representation and evaluation order affect dot products under explicitly defined arithmetic rules.
 
 Integer results must match independently calculated reference values exactly for all supported inputs. Later floating-point experiments will compare rounding effects across languages and evaluation orders using documented reference methods and justified error tolerances.
 
-The study will document its assumptions and reference calculations alongside observed errors and failure cases so others can repeat the controlled experiments. Its novelty has yet to be established.
+The experiment will record its arithmetic assumptions, reference calculations, observed errors and counterexamples. Novelty has not yet been established.
 
 ## Engineering standards
 
@@ -77,5 +77,3 @@ The study will document its assumptions and reference calculations alongside obs
 ## License
 
 This repository does not currently include a license file.
-
-
